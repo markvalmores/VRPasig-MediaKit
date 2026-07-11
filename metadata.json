@@ -1,0 +1,6 @@
+{
+  "name": "VR Pasig Media Kit",
+  "description": "Official media kit and brand asset center for VR PASIG Zero Zone Mark - Metro Manila's premier VR cyber café and lounge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
